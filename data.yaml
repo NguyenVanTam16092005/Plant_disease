@@ -1,0 +1,17 @@
+names:
+- Pepper__bell___Bacterial_spot
+- Pepper__bell___healthy
+- Potato___Early_blight
+- Potato___Late_blight
+- Potato___healthy
+- Tomato_Bacterial_spot
+- Tomato_Early_blight
+- Tomato_Late_blight
+- Tomato_Leaf_Mold
+- Tomato_Septoria_leaf_spot
+- Tomato_healthy
+nc: 11
+path: E:\HK5\Hoc may\Plant_disease\plant_disease_output\classification
+test: test
+train: train
+val: val

@@ -1,0 +1,14 @@
+services:
+  # Dự án AI của bạn
+  plant-ai-service:
+    build: .
+    ports:
+      - "8000:8000"
+
+  # Liên kết với Agentic Tool (Theo hướng dẫn bài Lab Docker)
+  docker-ai-agent:
+    image: docker/ai-agent-framework:latest
+    depends_on:
+      - plant-ai-service
+    environment:
+      - TOOLS_ENDPOINT=http://plant-ai-service:8000/predict
